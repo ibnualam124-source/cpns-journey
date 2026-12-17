@@ -1,0 +1,2602 @@
+[
+  {
+    "category": "TWK",
+    "topic": "Pancasila",
+    "question": "Rumusan Pancasila yang sah tercantum dalam ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Pembukaan UUD 1945 alinea keempat"
+      },
+      {
+        "value": "B",
+        "label": "Batang tubuh UUD 1945"
+      },
+      {
+        "value": "C",
+        "label": "Piagam Jakarta tanpa perubahan"
+      },
+      {
+        "value": "D",
+        "label": "Dekrit Presiden 1959"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Pembukaan UUD 1945 alinea keempat memuat rumusan Pancasila.",
+    "difficulty": 2
+  },
+  {
+    "category": "TWK",
+    "topic": "Pancasila",
+    "question": "Menghormati martabat setiap manusia mencerminkan sila ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Pertama"
+      },
+      {
+        "value": "B",
+        "label": "Kedua"
+      },
+      {
+        "value": "C",
+        "label": "Ketiga"
+      },
+      {
+        "value": "D",
+        "label": "Keempat"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Sila kedua menekankan kemanusiaan yang adil dan beradab.",
+    "difficulty": 2
+  },
+  {
+    "category": "TWK",
+    "topic": "Pancasila",
+    "question": "Musyawarah untuk mufakat merupakan pengamalan sila ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Pertama"
+      },
+      {
+        "value": "B",
+        "label": "Kedua"
+      },
+      {
+        "value": "C",
+        "label": "Keempat"
+      },
+      {
+        "value": "D",
+        "label": "Kelima"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Sila keempat mengatur kerakyatan melalui permusyawaratan/perwakilan.",
+    "difficulty": 2
+  },
+  {
+    "category": "TWK",
+    "topic": "Pancasila",
+    "question": "Membagi kesempatan kerja secara adil mencerminkan sila ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Kedua"
+      },
+      {
+        "value": "B",
+        "label": "Ketiga"
+      },
+      {
+        "value": "C",
+        "label": "Keempat"
+      },
+      {
+        "value": "D",
+        "label": "Kelima"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Sila kelima menekankan keadilan sosial.",
+    "difficulty": 2
+  },
+  {
+    "category": "TWK",
+    "topic": "Pancasila",
+    "question": "Pancasila disebut ideologi terbuka karena ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Nilai dasar dapat diganti bebas"
+      },
+      {
+        "value": "B",
+        "label": "Menerima semua ideologi"
+      },
+      {
+        "value": "C",
+        "label": "Nilai dasar tetap, penerapan berkembang"
+      },
+      {
+        "value": "D",
+        "label": "Hanya berlaku sementara"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Ideologi terbuka mempertahankan nilai dasar dan menyesuaikan penerapan dengan zaman.",
+    "difficulty": 2
+  },
+  {
+    "category": "TWK",
+    "topic": "UUD 1945",
+    "question": "Kedaulatan berada di tangan rakyat dan dilaksanakan menurut ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Keputusan partai"
+      },
+      {
+        "value": "B",
+        "label": "UUD"
+      },
+      {
+        "value": "C",
+        "label": "Perintah presiden"
+      },
+      {
+        "value": "D",
+        "label": "Kebiasaan"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Pasal 1 ayat (2) UUD 1945 menyatakan kedaulatan dilaksanakan menurut UUD.",
+    "difficulty": 2
+  },
+  {
+    "category": "TWK",
+    "topic": "UUD 1945",
+    "question": "Bentuk negara Indonesia adalah ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Federasi"
+      },
+      {
+        "value": "B",
+        "label": "Konfederasi"
+      },
+      {
+        "value": "C",
+        "label": "Kesatuan berbentuk republik"
+      },
+      {
+        "value": "D",
+        "label": "Monarki"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Pasal 1 ayat (1) menyebut Negara Kesatuan berbentuk Republik.",
+    "difficulty": 2
+  },
+  {
+    "category": "TWK",
+    "topic": "UUD 1945",
+    "question": "Lembaga yang berwenang mengubah dan menetapkan UUD adalah ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "DPR"
+      },
+      {
+        "value": "B",
+        "label": "MPR"
+      },
+      {
+        "value": "C",
+        "label": "DPD"
+      },
+      {
+        "value": "D",
+        "label": "MA"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Kewenangan mengubah dan menetapkan UUD dimiliki MPR.",
+    "difficulty": 2
+  },
+  {
+    "category": "TWK",
+    "topic": "UUD 1945",
+    "question": "Masa jabatan Presiden adalah ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "4 tahun tanpa batas"
+      },
+      {
+        "value": "B",
+        "label": "5 tahun dan dapat dipilih kembali satu kali"
+      },
+      {
+        "value": "C",
+        "label": "6 tahun dua kali"
+      },
+      {
+        "value": "D",
+        "label": "5 tahun tanpa dipilih kembali"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Presiden menjabat lima tahun dan dapat dipilih kembali satu kali.",
+    "difficulty": 2
+  },
+  {
+    "category": "TWK",
+    "topic": "UUD 1945",
+    "question": "Hak warga negara memperoleh pendidikan diatur dalam Pasal ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "27"
+      },
+      {
+        "value": "B",
+        "label": "28"
+      },
+      {
+        "value": "C",
+        "label": "31"
+      },
+      {
+        "value": "D",
+        "label": "33"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Pasal 31 UUD 1945 mengatur hak atas pendidikan.",
+    "difficulty": 2
+  },
+  {
+    "category": "TWK",
+    "topic": "UUD 1945",
+    "question": "Lembaga yang memegang kekuasaan membentuk undang-undang adalah ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Presiden"
+      },
+      {
+        "value": "B",
+        "label": "DPR"
+      },
+      {
+        "value": "C",
+        "label": "MPR"
+      },
+      {
+        "value": "D",
+        "label": "BPK"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Pasal 20 ayat (1) menyatakan DPR memegang kekuasaan membentuk UU.",
+    "difficulty": 2
+  },
+  {
+    "category": "TWK",
+    "topic": "UUD 1945",
+    "question": "Pemilu dilaksanakan setiap ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "3 tahun"
+      },
+      {
+        "value": "B",
+        "label": "4 tahun"
+      },
+      {
+        "value": "C",
+        "label": "5 tahun"
+      },
+      {
+        "value": "D",
+        "label": "6 tahun"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Pasal 22E UUD 1945 mengatur pemilu setiap lima tahun.",
+    "difficulty": 2
+  },
+  {
+    "category": "TWK",
+    "topic": "NKRI",
+    "question": "Makna Bhinneka Tunggal Ika adalah ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Berbeda-beda tetapi tetap satu"
+      },
+      {
+        "value": "B",
+        "label": "Semua harus sama"
+      },
+      {
+        "value": "C",
+        "label": "Perbedaan dihapus"
+      },
+      {
+        "value": "D",
+        "label": "Daerah di atas negara"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Semboyan ini menegaskan persatuan dalam keberagaman.",
+    "difficulty": 2
+  },
+  {
+    "category": "TWK",
+    "topic": "NKRI",
+    "question": "Salah satu tujuan nasional dalam Pembukaan UUD 1945 adalah ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Memperluas wilayah"
+      },
+      {
+        "value": "B",
+        "label": "Mencerdaskan kehidupan bangsa"
+      },
+      {
+        "value": "C",
+        "label": "Menguasai perdagangan dunia"
+      },
+      {
+        "value": "D",
+        "label": "Membentuk negara bagian"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Alinea keempat memuat tujuan mencerdaskan kehidupan bangsa.",
+    "difficulty": 2
+  },
+  {
+    "category": "TWK",
+    "topic": "NKRI",
+    "question": "Dalam negara kesatuan, kedaulatan berada pada ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Setiap provinsi"
+      },
+      {
+        "value": "B",
+        "label": "Kabupaten/kota"
+      },
+      {
+        "value": "C",
+        "label": "Negara secara keseluruhan"
+      },
+      {
+        "value": "D",
+        "label": "Organisasi masyarakat"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Negara kesatuan memiliki satu kedaulatan nasional.",
+    "difficulty": 2
+  },
+  {
+    "category": "TWK",
+    "topic": "NKRI",
+    "question": "Otonomi daerah bertujuan terutama untuk ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Menghapus pemerintah pusat"
+      },
+      {
+        "value": "B",
+        "label": "Meningkatkan pelayanan dan kesejahteraan daerah"
+      },
+      {
+        "value": "C",
+        "label": "Membentuk negara baru"
+      },
+      {
+        "value": "D",
+        "label": "Membebaskan daerah dari hukum"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Otonomi memberi ruang pengelolaan urusan daerah demi pelayanan dan kesejahteraan.",
+    "difficulty": 2
+  },
+  {
+    "category": "TWK",
+    "topic": "Sejarah",
+    "question": "Proklamasi kemerdekaan dibacakan pada ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "1 Juni 1945"
+      },
+      {
+        "value": "B",
+        "label": "17 Agustus 1945"
+      },
+      {
+        "value": "C",
+        "label": "18 Agustus 1945"
+      },
+      {
+        "value": "D",
+        "label": "10 November 1945"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Proklamasi dibacakan pada 17 Agustus 1945.",
+    "difficulty": 2
+  },
+  {
+    "category": "TWK",
+    "topic": "Sejarah",
+    "question": "BPUPKI dibentuk pada masa pendudukan ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Belanda"
+      },
+      {
+        "value": "B",
+        "label": "Inggris"
+      },
+      {
+        "value": "C",
+        "label": "Jepang"
+      },
+      {
+        "value": "D",
+        "label": "Portugis"
+      }
+    ],
+    "answer": "C",
+    "explanation": "BPUPKI dibentuk oleh pemerintah pendudukan Jepang pada 1945.",
+    "difficulty": 2
+  },
+  {
+    "category": "TWK",
+    "topic": "Sejarah",
+    "question": "Sumpah Pemuda diperingati setiap ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "20 Mei"
+      },
+      {
+        "value": "B",
+        "label": "28 Oktober"
+      },
+      {
+        "value": "C",
+        "label": "17 Agustus"
+      },
+      {
+        "value": "D",
+        "label": "10 November"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Kongres Pemuda II menghasilkan Sumpah Pemuda pada 28 Oktober 1928.",
+    "difficulty": 2
+  },
+  {
+    "category": "TWK",
+    "topic": "Sejarah",
+    "question": "Hari Kebangkitan Nasional berkaitan dengan berdirinya ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Budi Utomo"
+      },
+      {
+        "value": "B",
+        "label": "Indische Partij"
+      },
+      {
+        "value": "C",
+        "label": "PNI"
+      },
+      {
+        "value": "D",
+        "label": "Taman Siswa"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Budi Utomo berdiri pada 20 Mei 1908.",
+    "difficulty": 2
+  },
+  {
+    "category": "TWK",
+    "topic": "Sejarah",
+    "question": "Piagam Jakarta dirumuskan oleh ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Panitia Sembilan"
+      },
+      {
+        "value": "B",
+        "label": "PPKI"
+      },
+      {
+        "value": "C",
+        "label": "KNIP"
+      },
+      {
+        "value": "D",
+        "label": "BPUPKI secara pleno"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Panitia Sembilan merumuskan Piagam Jakarta pada 22 Juni 1945.",
+    "difficulty": 2
+  },
+  {
+    "category": "TWK",
+    "topic": "Bela Negara",
+    "question": "Contoh bela negara dalam kehidupan pelajar/pegawai adalah ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Menghindari kewajiban"
+      },
+      {
+        "value": "B",
+        "label": "Belajar/ bekerja sungguh-sungguh dan taat hukum"
+      },
+      {
+        "value": "C",
+        "label": "Menyebar hoaks"
+      },
+      {
+        "value": "D",
+        "label": "Merusak fasilitas umum"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Bela negara dapat dilakukan melalui kontribusi positif dan ketaatan hukum.",
+    "difficulty": 2
+  },
+  {
+    "category": "TWK",
+    "topic": "Bela Negara",
+    "question": "Menerima berita provokatif, tindakan tepat adalah ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Langsung membagikan"
+      },
+      {
+        "value": "B",
+        "label": "Memeriksa sumber dan fakta"
+      },
+      {
+        "value": "C",
+        "label": "Menambah opini"
+      },
+      {
+        "value": "D",
+        "label": "Menganggap benar karena cocok"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Verifikasi mencegah hoaks dan perpecahan.",
+    "difficulty": 2
+  },
+  {
+    "category": "TWK",
+    "topic": "Integritas",
+    "question": "Menemukan kesalahan laporan yang menguntungkan diri sendiri, Anda ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Membiarkan"
+      },
+      {
+        "value": "B",
+        "label": "Menghapus bukti"
+      },
+      {
+        "value": "C",
+        "label": "Melaporkan dan memperbaiki sesuai prosedur"
+      },
+      {
+        "value": "D",
+        "label": "Menunggu ketahuan"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Integritas menuntut kejujuran dan koreksi.",
+    "difficulty": 2
+  },
+  {
+    "category": "TWK",
+    "topic": "Integritas",
+    "question": "Konflik kepentingan terjadi ketika ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Bekerja sesuai SOP"
+      },
+      {
+        "value": "B",
+        "label": "Kepentingan pribadi berpotensi memengaruhi keputusan jabatan"
+      },
+      {
+        "value": "C",
+        "label": "Mengikuti pelatihan"
+      },
+      {
+        "value": "D",
+        "label": "Melakukan evaluasi"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Konflik kepentingan mengganggu objektivitas keputusan.",
+    "difficulty": 2
+  },
+  {
+    "category": "TWK",
+    "topic": "Integritas",
+    "question": "Mendapat hadiah mahal dari pengguna layanan, Anda ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Menerima"
+      },
+      {
+        "value": "B",
+        "label": "Menerima jika kecil"
+      },
+      {
+        "value": "C",
+        "label": "Menolak/melaporkan sesuai aturan gratifikasi"
+      },
+      {
+        "value": "D",
+        "label": "Meminta bentuk lain"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Hadiah terkait jabatan harus ditangani sesuai aturan gratifikasi.",
+    "difficulty": 2
+  },
+  {
+    "category": "TWK",
+    "topic": "Bhinneka",
+    "question": "Menjaga kerukunan masyarakat majemuk dilakukan dengan ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Menyeragamkan tradisi"
+      },
+      {
+        "value": "B",
+        "label": "Menghormati perbedaan dan aturan bersama"
+      },
+      {
+        "value": "C",
+        "label": "Menghindari kelompok lain"
+      },
+      {
+        "value": "D",
+        "label": "Menyebar stereotip"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Penghormatan keberagaman memperkuat persatuan.",
+    "difficulty": 2
+  },
+  {
+    "category": "TWK",
+    "topic": "Konstitusi",
+    "question": "Hukum dasar tertulis tertinggi Indonesia adalah ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Perpres"
+      },
+      {
+        "value": "B",
+        "label": "Undang-undang"
+      },
+      {
+        "value": "C",
+        "label": "UUD 1945"
+      },
+      {
+        "value": "D",
+        "label": "Peraturan pemerintah"
+      }
+    ],
+    "answer": "C",
+    "explanation": "UUD 1945 merupakan hukum dasar tertulis tertinggi.",
+    "difficulty": 2
+  },
+  {
+    "category": "TWK",
+    "topic": "Lembaga Negara",
+    "question": "Lembaga pemeriksa pengelolaan keuangan negara adalah ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "BPK"
+      },
+      {
+        "value": "B",
+        "label": "KPU"
+      },
+      {
+        "value": "C",
+        "label": "KY"
+      },
+      {
+        "value": "D",
+        "label": "Komnas HAM"
+      }
+    ],
+    "answer": "A",
+    "explanation": "BPK memeriksa pengelolaan dan tanggung jawab keuangan negara.",
+    "difficulty": 2
+  },
+  {
+    "category": "TWK",
+    "topic": "Lembaga Negara",
+    "question": "Mahkamah Konstitusi menguji undang-undang terhadap ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Perpres"
+      },
+      {
+        "value": "B",
+        "label": "UUD 1945"
+      },
+      {
+        "value": "C",
+        "label": "Perda"
+      },
+      {
+        "value": "D",
+        "label": "Keputusan menteri"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Salah satu kewenangan MK adalah menguji UU terhadap UUD.",
+    "difficulty": 2
+  },
+  {
+    "category": "TWK",
+    "topic": "Demokrasi",
+    "question": "Demokrasi konstitusional berarti ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Kekuasaan tanpa batas"
+      },
+      {
+        "value": "B",
+        "label": "Kekuasaan dibatasi konstitusi dan hukum"
+      },
+      {
+        "value": "C",
+        "label": "Pejabat tak dapat dikritik"
+      },
+      {
+        "value": "D",
+        "label": "Hak ditentukan kedekatan"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Konstitusi membatasi kekuasaan dan melindungi hak warga.",
+    "difficulty": 2
+  },
+  {
+    "category": "TWK",
+    "topic": "Nasionalisme",
+    "question": "Nasionalisme sehat ditunjukkan dengan ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Merendahkan bangsa lain"
+      },
+      {
+        "value": "B",
+        "label": "Mencintai bangsa sendiri dan menghormati bangsa lain"
+      },
+      {
+        "value": "C",
+        "label": "Menolak kerja sama"
+      },
+      {
+        "value": "D",
+        "label": "Menolak budaya lain"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Cinta bangsa tidak perlu merendahkan bangsa lain.",
+    "difficulty": 2
+  },
+  {
+    "category": "TWK",
+    "topic": "Pelayanan Publik",
+    "question": "Pelayanan nondiskriminatif berarti ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Mendahulukan kenalan"
+      },
+      {
+        "value": "B",
+        "label": "Memberi layanan sesuai standar yang sama"
+      },
+      {
+        "value": "C",
+        "label": "Membedakan status sosial"
+      },
+      {
+        "value": "D",
+        "label": "Membatasi kelompok tertentu"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Layanan diberikan setara sesuai syarat dan standar.",
+    "difficulty": 2
+  },
+  {
+    "category": "TWK",
+    "topic": "Pancasila",
+    "question": "Berbeda pilihan politik, sikap tepat adalah ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Memutus hubungan"
+      },
+      {
+        "value": "B",
+        "label": "Menghormati pilihan dan menjaga persatuan"
+      },
+      {
+        "value": "C",
+        "label": "Memaksakan pilihan"
+      },
+      {
+        "value": "D",
+        "label": "Menyebar fitnah"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Demokrasi mengharuskan penghormatan perbedaan secara damai.",
+    "difficulty": 2
+  },
+  {
+    "category": "TIU",
+    "topic": "Aritmetika",
+    "question": "Harga Rp240.000 didiskon 15%. Harga akhir ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Rp196.000"
+      },
+      {
+        "value": "B",
+        "label": "Rp200.000"
+      },
+      {
+        "value": "C",
+        "label": "Rp204.000"
+      },
+      {
+        "value": "D",
+        "label": "Rp216.000"
+      }
+    ],
+    "answer": "C",
+    "explanation": "15% × 240.000 = 36.000; harga akhir Rp204.000.",
+    "difficulty": 2
+  },
+  {
+    "category": "TIU",
+    "topic": "Aritmetika",
+    "question": "Perbandingan pria:wanita 3:5, total 64. Jumlah wanita ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "24"
+      },
+      {
+        "value": "B",
+        "label": "32"
+      },
+      {
+        "value": "C",
+        "label": "40"
+      },
+      {
+        "value": "D",
+        "label": "48"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Total bagian 8; satu bagian 8; wanita 5 × 8 = 40.",
+    "difficulty": 2
+  },
+  {
+    "category": "TIU",
+    "topic": "Aritmetika",
+    "question": "Rata-rata 5 nilai 76. Empat nilai berjumlah 300. Nilai kelima ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "70"
+      },
+      {
+        "value": "B",
+        "label": "75"
+      },
+      {
+        "value": "C",
+        "label": "80"
+      },
+      {
+        "value": "D",
+        "label": "85"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Total nilai 380; nilai kelima 380 − 300 = 80.",
+    "difficulty": 2
+  },
+  {
+    "category": "TIU",
+    "topic": "Aritmetika",
+    "question": "Jarak 150 km ditempuh 3 jam. Kecepatan rata-rata ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "40 km/jam"
+      },
+      {
+        "value": "B",
+        "label": "45 km/jam"
+      },
+      {
+        "value": "C",
+        "label": "50 km/jam"
+      },
+      {
+        "value": "D",
+        "label": "60 km/jam"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Kecepatan = 150 ÷ 3 = 50 km/jam.",
+    "difficulty": 2
+  },
+  {
+    "category": "TIU",
+    "topic": "Aritmetika",
+    "question": "4 pekerja selesai 12 hari. 6 pekerja dengan produktivitas sama perlu ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "6 hari"
+      },
+      {
+        "value": "B",
+        "label": "8 hari"
+      },
+      {
+        "value": "C",
+        "label": "9 hari"
+      },
+      {
+        "value": "D",
+        "label": "10 hari"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Beban 48 hari-orang; 48 ÷ 6 = 8 hari.",
+    "difficulty": 2
+  },
+  {
+    "category": "TIU",
+    "topic": "Aritmetika",
+    "question": "Bunga sederhana 6% setahun dari Rp2 juta selama 8 bulan ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Rp60.000"
+      },
+      {
+        "value": "B",
+        "label": "Rp80.000"
+      },
+      {
+        "value": "C",
+        "label": "Rp100.000"
+      },
+      {
+        "value": "D",
+        "label": "Rp120.000"
+      }
+    ],
+    "answer": "B",
+    "explanation": "2.000.000 × 0,06 × 8/12 = Rp80.000.",
+    "difficulty": 2
+  },
+  {
+    "category": "TIU",
+    "topic": "Aritmetika",
+    "question": "25% dari 360 ditambah 15% dari 200 adalah ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "100"
+      },
+      {
+        "value": "B",
+        "label": "110"
+      },
+      {
+        "value": "C",
+        "label": "120"
+      },
+      {
+        "value": "D",
+        "label": "130"
+      }
+    ],
+    "answer": "C",
+    "explanation": "90 + 30 = 120.",
+    "difficulty": 2
+  },
+  {
+    "category": "TIU",
+    "topic": "Aritmetika",
+    "question": "Tangki terisi 3/5. Tambahan 24 liter membuat penuh. Kapasitas ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "40 liter"
+      },
+      {
+        "value": "B",
+        "label": "50 liter"
+      },
+      {
+        "value": "C",
+        "label": "60 liter"
+      },
+      {
+        "value": "D",
+        "label": "72 liter"
+      }
+    ],
+    "answer": "C",
+    "explanation": "2/5 kapasitas = 24; kapasitas = 60 liter.",
+    "difficulty": 2
+  },
+  {
+    "category": "TIU",
+    "topic": "Aritmetika",
+    "question": "Deret 4, 9, 16, 25, 36, ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "42"
+      },
+      {
+        "value": "B",
+        "label": "45"
+      },
+      {
+        "value": "C",
+        "label": "49"
+      },
+      {
+        "value": "D",
+        "label": "64"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Deret kuadrat 2² sampai 6²; berikutnya 7² = 49.",
+    "difficulty": 2
+  },
+  {
+    "category": "TIU",
+    "topic": "Aritmetika",
+    "question": "Deret 3, 7, 15, 31, 63, ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "95"
+      },
+      {
+        "value": "B",
+        "label": "111"
+      },
+      {
+        "value": "C",
+        "label": "127"
+      },
+      {
+        "value": "D",
+        "label": "129"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Pola ×2 +1; 63 × 2 + 1 = 127.",
+    "difficulty": 2
+  },
+  {
+    "category": "TIU",
+    "topic": "Aritmetika",
+    "question": "Jika 2x + 7 = 25, x = ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "7"
+      },
+      {
+        "value": "B",
+        "label": "8"
+      },
+      {
+        "value": "C",
+        "label": "9"
+      },
+      {
+        "value": "D",
+        "label": "10"
+      }
+    ],
+    "answer": "C",
+    "explanation": "2x = 18 sehingga x = 9.",
+    "difficulty": 2
+  },
+  {
+    "category": "TIU",
+    "topic": "Aritmetika",
+    "question": "40 buku dibeli Rp12.000 dan dijual Rp15.000 per buku. Untung total ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Rp80.000"
+      },
+      {
+        "value": "B",
+        "label": "Rp100.000"
+      },
+      {
+        "value": "C",
+        "label": "Rp120.000"
+      },
+      {
+        "value": "D",
+        "label": "Rp140.000"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Untung Rp3.000 per buku; total Rp120.000.",
+    "difficulty": 2
+  },
+  {
+    "category": "TIU",
+    "topic": "Aritmetika",
+    "question": "Keran A mengisi bak 6 jam, B 3 jam. Bersama-sama perlu ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "1 jam"
+      },
+      {
+        "value": "B",
+        "label": "2 jam"
+      },
+      {
+        "value": "C",
+        "label": "3 jam"
+      },
+      {
+        "value": "D",
+        "label": "4 jam"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Laju 1/6 + 1/3 = 1/2 bak/jam; perlu 2 jam.",
+    "difficulty": 2
+  },
+  {
+    "category": "TIU",
+    "topic": "Aritmetika",
+    "question": "Kelas 30 siswa, 40% perempuan. Jumlah laki-laki ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "12"
+      },
+      {
+        "value": "B",
+        "label": "16"
+      },
+      {
+        "value": "C",
+        "label": "18"
+      },
+      {
+        "value": "D",
+        "label": "20"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Perempuan 12; laki-laki 30 − 12 = 18.",
+    "difficulty": 2
+  },
+  {
+    "category": "TIU",
+    "topic": "Aritmetika",
+    "question": "Harga setelah naik 20% menjadi Rp180.000. Harga awal ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Rp140.000"
+      },
+      {
+        "value": "B",
+        "label": "Rp145.000"
+      },
+      {
+        "value": "C",
+        "label": "Rp150.000"
+      },
+      {
+        "value": "D",
+        "label": "Rp160.000"
+      }
+    ],
+    "answer": "C",
+    "explanation": "180.000 ÷ 1,2 = Rp150.000.",
+    "difficulty": 2
+  },
+  {
+    "category": "TIU",
+    "topic": "Verbal",
+    "question": "Sinonim akurat adalah ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Tepat"
+      },
+      {
+        "value": "B",
+        "label": "Lambat"
+      },
+      {
+        "value": "C",
+        "label": "Ragu"
+      },
+      {
+        "value": "D",
+        "label": "Samar"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Akurat berarti tepat atau cermat.",
+    "difficulty": 2
+  },
+  {
+    "category": "TIU",
+    "topic": "Verbal",
+    "question": "Antonim konkret adalah ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Nyata"
+      },
+      {
+        "value": "B",
+        "label": "Faktual"
+      },
+      {
+        "value": "C",
+        "label": "Abstrak"
+      },
+      {
+        "value": "D",
+        "label": "Jelas"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Konkret berarti nyata; lawannya abstrak.",
+    "difficulty": 2
+  },
+  {
+    "category": "TIU",
+    "topic": "Verbal",
+    "question": "Dokter : pasien = guru : ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Buku"
+      },
+      {
+        "value": "B",
+        "label": "Murid"
+      },
+      {
+        "value": "C",
+        "label": "Sekolah"
+      },
+      {
+        "value": "D",
+        "label": "Kelas"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Dokter melayani pasien; guru mendidik murid.",
+    "difficulty": 2
+  },
+  {
+    "category": "TIU",
+    "topic": "Verbal",
+    "question": "Makna implisit adalah ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Dinyatakan langsung"
+      },
+      {
+        "value": "B",
+        "label": "Terkandung tersirat"
+      },
+      {
+        "value": "C",
+        "label": "Dibuktikan angka"
+      },
+      {
+        "value": "D",
+        "label": "Diulang"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Implisit berarti tersirat.",
+    "difficulty": 2
+  },
+  {
+    "category": "TIU",
+    "topic": "Verbal",
+    "question": "Yang tidak sekelompok adalah ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Mawar"
+      },
+      {
+        "value": "B",
+        "label": "Melati"
+      },
+      {
+        "value": "C",
+        "label": "Anggrek"
+      },
+      {
+        "value": "D",
+        "label": "Bayam"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Tiga pilihan merupakan bunga; bayam sayuran daun.",
+    "difficulty": 2
+  },
+  {
+    "category": "TIU",
+    "topic": "Verbal",
+    "question": "Kompas : arah = termometer : ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Tekanan"
+      },
+      {
+        "value": "B",
+        "label": "Suhu"
+      },
+      {
+        "value": "C",
+        "label": "Kecepatan"
+      },
+      {
+        "value": "D",
+        "label": "Jarak"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Kompas menunjukkan arah; termometer mengukur suhu.",
+    "difficulty": 2
+  },
+  {
+    "category": "TIU",
+    "topic": "Verbal",
+    "question": "Sinonim kendala adalah ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Dukungan"
+      },
+      {
+        "value": "B",
+        "label": "Hambatan"
+      },
+      {
+        "value": "C",
+        "label": "Peluang"
+      },
+      {
+        "value": "D",
+        "label": "Tujuan"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Kendala berarti hambatan.",
+    "difficulty": 2
+  },
+  {
+    "category": "TIU",
+    "topic": "Verbal",
+    "question": "Antonim progresif dalam konteks kemajuan adalah ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Maju"
+      },
+      {
+        "value": "B",
+        "label": "Berkembang"
+      },
+      {
+        "value": "C",
+        "label": "Mundur"
+      },
+      {
+        "value": "D",
+        "label": "Inovatif"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Progresif berarti menuju kemajuan; lawannya mundur/regresif.",
+    "difficulty": 2
+  },
+  {
+    "category": "TIU",
+    "topic": "Logika",
+    "question": "Semua arsip penting disimpan. X arsip penting. Kesimpulan ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "X disimpan"
+      },
+      {
+        "value": "B",
+        "label": "X dimusnahkan"
+      },
+      {
+        "value": "C",
+        "label": "Semua dokumen arsip penting"
+      },
+      {
+        "value": "D",
+        "label": "X bukan dokumen"
+      }
+    ],
+    "answer": "A",
+    "explanation": "X termasuk arsip penting sehingga harus disimpan.",
+    "difficulty": 2
+  },
+  {
+    "category": "TIU",
+    "topic": "Logika",
+    "question": "Jika hujan maka jalan basah. Jalan tidak basah. Berdasarkan premis ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Hujan turun"
+      },
+      {
+        "value": "B",
+        "label": "Hujan tidak turun"
+      },
+      {
+        "value": "C",
+        "label": "Jalan selalu kering"
+      },
+      {
+        "value": "D",
+        "label": "Tak ada kesimpulan"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Modus tollens: tidak basah berarti kondisi hujan tidak terjadi dalam premis.",
+    "difficulty": 2
+  },
+  {
+    "category": "TIU",
+    "topic": "Logika",
+    "question": "A di depan B dan C di belakang B. Yang pasti benar ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "A sebelum B"
+      },
+      {
+        "value": "B",
+        "label": "C sebelum A"
+      },
+      {
+        "value": "C",
+        "label": "D sebelum E"
+      },
+      {
+        "value": "D",
+        "label": "E terakhir"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Hubungan A sebelum B dinyatakan langsung; posisi D dan E tak diketahui.",
+    "difficulty": 2
+  },
+  {
+    "category": "TIU",
+    "topic": "Logika",
+    "question": "Semua P adalah Q; sebagian Q adalah R. Hubungan P dan R ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Semua P pasti R"
+      },
+      {
+        "value": "B",
+        "label": "Sebagian P pasti R"
+      },
+      {
+        "value": "C",
+        "label": "Tidak dapat dipastikan"
+      },
+      {
+        "value": "D",
+        "label": "Tidak ada Q yang P"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Sebagian Q yang R belum tentu mencakup anggota P.",
+    "difficulty": 2
+  },
+  {
+    "category": "TIU",
+    "topic": "Logika",
+    "question": "Deret huruf A, C, F, J, O, ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "S"
+      },
+      {
+        "value": "B",
+        "label": "T"
+      },
+      {
+        "value": "C",
+        "label": "U"
+      },
+      {
+        "value": "D",
+        "label": "V"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Lompatan +2,+3,+4,+5 lalu +6; O menjadi U.",
+    "difficulty": 2
+  },
+  {
+    "category": "TIU",
+    "topic": "Logika",
+    "question": "Jika hari ini Rabu, 45 hari lagi adalah ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Kamis"
+      },
+      {
+        "value": "B",
+        "label": "Jumat"
+      },
+      {
+        "value": "C",
+        "label": "Sabtu"
+      },
+      {
+        "value": "D",
+        "label": "Minggu"
+      }
+    ],
+    "answer": "C",
+    "explanation": "45 mod 7 = 3; tiga hari setelah Rabu adalah Sabtu.",
+    "difficulty": 2
+  },
+  {
+    "category": "TIU",
+    "topic": "Logika",
+    "question": "22 suka matematika, 18 bahasa, 8 keduanya. Minimal salah satu ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "30"
+      },
+      {
+        "value": "B",
+        "label": "32"
+      },
+      {
+        "value": "C",
+        "label": "34"
+      },
+      {
+        "value": "D",
+        "label": "40"
+      }
+    ],
+    "answer": "B",
+    "explanation": "22 + 18 − 8 = 32.",
+    "difficulty": 2
+  },
+  {
+    "category": "TIU",
+    "topic": "Logika",
+    "question": "Negasi dari 'Semua peserta hadir' adalah ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Tidak ada yang hadir"
+      },
+      {
+        "value": "B",
+        "label": "Setidaknya satu peserta tidak hadir"
+      },
+      {
+        "value": "C",
+        "label": "Semua tidak hadir"
+      },
+      {
+        "value": "D",
+        "label": "Mayoritas tidak hadir"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Negasi pernyataan universal adalah ada minimal satu pengecualian.",
+    "difficulty": 2
+  },
+  {
+    "category": "TIU",
+    "topic": "Logika",
+    "question": "Deret 2, 6, 12, 20, 30, ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "36"
+      },
+      {
+        "value": "B",
+        "label": "40"
+      },
+      {
+        "value": "C",
+        "label": "42"
+      },
+      {
+        "value": "D",
+        "label": "44"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Pola n(n+1); berikutnya 6 × 7 = 42.",
+    "difficulty": 2
+  },
+  {
+    "category": "TIU",
+    "topic": "Aritmetika",
+    "question": "Skala peta 1:200.000; jarak peta 3,5 cm. Jarak nyata ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "5 km"
+      },
+      {
+        "value": "B",
+        "label": "6 km"
+      },
+      {
+        "value": "C",
+        "label": "7 km"
+      },
+      {
+        "value": "D",
+        "label": "8 km"
+      }
+    ],
+    "answer": "C",
+    "explanation": "3,5 × 200.000 cm = 700.000 cm = 7 km.",
+    "difficulty": 2
+  },
+  {
+    "category": "TKP",
+    "topic": "Pelayanan",
+    "question": "Warga marah karena antrean lama. Anda ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Menjelaskan tenang, meminta maaf, memberi informasi antrean"
+      },
+      {
+        "value": "B",
+        "label": "Meminta menunggu tanpa penjelasan"
+      },
+      {
+        "value": "C",
+        "label": "Menyuruh datang lain hari"
+      },
+      {
+        "value": "D",
+        "label": "Mengabaikan"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Empati, informasi jelas, dan bantuan sesuai prosedur adalah respons pelayanan terbaik.",
+    "difficulty": 2
+  },
+  {
+    "category": "TKP",
+    "topic": "Integritas",
+    "question": "Atasan meminta angka laporan diubah agar terlihat baik. Anda ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Mengikuti"
+      },
+      {
+        "value": "B",
+        "label": "Menolak profesional dan menjelaskan pentingnya data benar"
+      },
+      {
+        "value": "C",
+        "label": "Mengubah sedikit"
+      },
+      {
+        "value": "D",
+        "label": "Meminta rekan melakukannya"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Integritas menuntut laporan akurat dan keberanian menyampaikan keberatan.",
+    "difficulty": 2
+  },
+  {
+    "category": "TKP",
+    "topic": "Kerja Sama",
+    "question": "Rekan tertinggal menyelesaikan tugas tim. Anda ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Membiarkan"
+      },
+      {
+        "value": "B",
+        "label": "Mencari hambatan dan menyepakati dukungan"
+      },
+      {
+        "value": "C",
+        "label": "Mengambil alih semua tugas"
+      },
+      {
+        "value": "D",
+        "label": "Langsung menyalahkan"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Kolaborasi berarti membantu mengatasi hambatan sambil menjaga tanggung jawab.",
+    "difficulty": 2
+  },
+  {
+    "category": "TKP",
+    "topic": "Adaptasi",
+    "question": "Aplikasi layanan baru diterapkan dan Anda belum mahir. Anda ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Menolak"
+      },
+      {
+        "value": "B",
+        "label": "Mempelajari panduan dan berlatih"
+      },
+      {
+        "value": "C",
+        "label": "Tetap memakai cara lama"
+      },
+      {
+        "value": "D",
+        "label": "Menunggu semua mahir"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Adaptif berarti mau belajar dan menyesuaikan diri.",
+    "difficulty": 2
+  },
+  {
+    "category": "TKP",
+    "topic": "Orientasi Hasil",
+    "question": "Banyak tugas bertenggat dekat. Anda ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Mengerjakan yang mudah saja"
+      },
+      {
+        "value": "B",
+        "label": "Memetakan urgensi dan dampak lalu memprioritaskan"
+      },
+      {
+        "value": "C",
+        "label": "Menunggu arahan setiap tugas"
+      },
+      {
+        "value": "D",
+        "label": "Mengerjakan bersamaan tanpa rencana"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Prioritas berdasarkan urgensi, dampak, dan tenggat meningkatkan efektivitas.",
+    "difficulty": 2
+  },
+  {
+    "category": "TKP",
+    "topic": "Komunikasi",
+    "question": "Berbeda pendapat dalam rapat. Anda ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Memotong pembicaraan"
+      },
+      {
+        "value": "B",
+        "label": "Menyampaikan data dan mendengarkan tanggapan"
+      },
+      {
+        "value": "C",
+        "label": "Diam lalu bergosip"
+      },
+      {
+        "value": "D",
+        "label": "Meminta rekan dikeluarkan"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Komunikasi efektif memakai alasan dan menghargai pendapat.",
+    "difficulty": 2
+  },
+  {
+    "category": "TKP",
+    "topic": "Disiplin",
+    "question": "Akan terlambat karena kendala perjalanan. Anda ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Tidak memberi kabar"
+      },
+      {
+        "value": "B",
+        "label": "Memberi informasi sesuai prosedur dan mengupayakan solusi"
+      },
+      {
+        "value": "C",
+        "label": "Meminta rekan absenkan"
+      },
+      {
+        "value": "D",
+        "label": "Mengubah jam hadir"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Disiplin ditunjukkan dengan komunikasi jujur dan mengikuti aturan.",
+    "difficulty": 2
+  },
+  {
+    "category": "TKP",
+    "topic": "Anti Korupsi",
+    "question": "Vendor memberi hadiah mahal setelah pengadaan. Anda ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Menerima"
+      },
+      {
+        "value": "B",
+        "label": "Membagi dengan tim"
+      },
+      {
+        "value": "C",
+        "label": "Menolak dan melaporkan sesuai aturan"
+      },
+      {
+        "value": "D",
+        "label": "Menyimpan diam-diam"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Hadiah terkait jabatan berisiko menjadi gratifikasi dan harus ditangani sesuai ketentuan.",
+    "difficulty": 2
+  },
+  {
+    "category": "TKP",
+    "topic": "Pelayanan",
+    "question": "Lansia kesulitan memahami formulir. Anda ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Meminta keluarga mengurus"
+      },
+      {
+        "value": "B",
+        "label": "Menjelaskan dengan bahasa sederhana dan menjaga privasi"
+      },
+      {
+        "value": "C",
+        "label": "Meminta membaca ulang"
+      },
+      {
+        "value": "D",
+        "label": "Mengabaikan"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Layanan inklusif menyesuaikan komunikasi dan menjaga hak pengguna.",
+    "difficulty": 2
+  },
+  {
+    "category": "TKP",
+    "topic": "Kerja Sama",
+    "question": "Tim beragam latar belakang dan cara kerja. Anda ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Memaksakan cara sendiri"
+      },
+      {
+        "value": "B",
+        "label": "Menyepakati tujuan, peran, dan komunikasi"
+      },
+      {
+        "value": "C",
+        "label": "Membentuk kelompok pertemanan"
+      },
+      {
+        "value": "D",
+        "label": "Menghindari yang berbeda"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Kesepakatan bersama membantu tim memanfaatkan keberagaman.",
+    "difficulty": 2
+  },
+  {
+    "category": "TKP",
+    "topic": "Profesionalisme",
+    "question": "Menerima kritik atas pekerjaan. Anda ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Membela diri"
+      },
+      {
+        "value": "B",
+        "label": "Mendengar, meminta contoh, dan memperbaiki"
+      },
+      {
+        "value": "C",
+        "label": "Menganggap serangan"
+      },
+      {
+        "value": "D",
+        "label": "Menghindari pemberi kritik"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Umpan balik dapat digunakan untuk meningkatkan mutu kerja.",
+    "difficulty": 2
+  },
+  {
+    "category": "TKP",
+    "topic": "Konflik",
+    "question": "Dua rekan berselisih dan mengganggu tim. Anda ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Memihak teman"
+      },
+      {
+        "value": "B",
+        "label": "Memfasilitasi dialog berbasis fakta"
+      },
+      {
+        "value": "C",
+        "label": "Menyebarkan cerita"
+      },
+      {
+        "value": "D",
+        "label": "Membiarkan"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Penyelesaian objektif berfokus pada fakta dan solusi.",
+    "difficulty": 2
+  },
+  {
+    "category": "TKP",
+    "topic": "Inovasi",
+    "question": "Proses administrasi berulang memakan waktu. Anda ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Mengubah sendiri tanpa izin"
+      },
+      {
+        "value": "B",
+        "label": "Menganalisis dan mengusulkan perbaikan melalui prosedur"
+      },
+      {
+        "value": "C",
+        "label": "Mengabaikan"
+      },
+      {
+        "value": "D",
+        "label": "Menghapus tahapan tanpa kajian"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Inovasi perlu berbasis masalah, risiko, dan tata kelola.",
+    "difficulty": 2
+  },
+  {
+    "category": "TKP",
+    "topic": "Kerahasiaan",
+    "question": "Teman meminta data pribadi warga di luar kewenangannya. Anda ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Memberikan"
+      },
+      {
+        "value": "B",
+        "label": "Mengirim sebagian"
+      },
+      {
+        "value": "C",
+        "label": "Menolak dan menjelaskan aturan akses data"
+      },
+      {
+        "value": "D",
+        "label": "Meminta imbalan"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Data pribadi hanya dibagikan sesuai kewenangan dan tujuan sah.",
+    "difficulty": 2
+  },
+  {
+    "category": "TKP",
+    "topic": "Tanggung Jawab",
+    "question": "Menemukan kesalahan pada pekerjaan yang telah dikirim. Anda ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Menyembunyikan"
+      },
+      {
+        "value": "B",
+        "label": "Memberi tahu pihak terkait dan memperbaiki"
+      },
+      {
+        "value": "C",
+        "label": "Menunggu ketahuan"
+      },
+      {
+        "value": "D",
+        "label": "Menyalahkan sistem"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Tanggung jawab berarti transparan dan segera mengoreksi.",
+    "difficulty": 2
+  },
+  {
+    "category": "TKP",
+    "topic": "Pelayanan",
+    "question": "Warga meminta layanan tanpa memenuhi syarat. Anda ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Meloloskan"
+      },
+      {
+        "value": "B",
+        "label": "Menolak kasar"
+      },
+      {
+        "value": "C",
+        "label": "Menjelaskan syarat dan langkah pemenuhan"
+      },
+      {
+        "value": "D",
+        "label": "Meminta biaya tambahan"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Pelayanan tetap taat aturan sambil memberi solusi yang sah.",
+    "difficulty": 2
+  },
+  {
+    "category": "TKP",
+    "topic": "Adaptasi",
+    "question": "Prioritas berubah mendadak karena keadaan darurat. Anda ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Tetap rencana lama"
+      },
+      {
+        "value": "B",
+        "label": "Konfirmasi prioritas, sesuaikan rencana, dan koordinasikan"
+      },
+      {
+        "value": "C",
+        "label": "Hentikan semua pekerjaan"
+      },
+      {
+        "value": "D",
+        "label": "Menunggu orang lain"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Adaptasi membutuhkan koordinasi agar perubahan terkendali.",
+    "difficulty": 2
+  },
+  {
+    "category": "TKP",
+    "topic": "Kerja Sama",
+    "question": "Rekan baru belum memahami alur. Anda ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Membiarkan"
+      },
+      {
+        "value": "B",
+        "label": "Memberi orientasi dan panduan serta membuka ruang tanya"
+      },
+      {
+        "value": "C",
+        "label": "Mengkritik di depan tim"
+      },
+      {
+        "value": "D",
+        "label": "Mengambil semua tugas"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Berbagi pengetahuan mempercepat adaptasi dan kinerja.",
+    "difficulty": 2
+  },
+  {
+    "category": "TKP",
+    "topic": "Integritas",
+    "question": "Rekan menyalahgunakan fasilitas kantor. Anda ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Ikut menggunakan"
+      },
+      {
+        "value": "B",
+        "label": "Mengingatkan dan gunakan mekanisme pelaporan bila berlanjut"
+      },
+      {
+        "value": "C",
+        "label": "Menyebarkan di media sosial"
+      },
+      {
+        "value": "D",
+        "label": "Membiarkan"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Sikap berintegritas mengutamakan pengingat dan jalur resmi.",
+    "difficulty": 2
+  },
+  {
+    "category": "TKP",
+    "topic": "Ketahanan",
+    "question": "Beban kerja meningkat dan waktu terbatas. Anda ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Bekerja tanpa istirahat"
+      },
+      {
+        "value": "B",
+        "label": "Prioritaskan, koordinasikan kapasitas, jaga kualitas"
+      },
+      {
+        "value": "C",
+        "label": "Turunkan mutu diam-diam"
+      },
+      {
+        "value": "D",
+        "label": "Tolak semua tugas"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Pengelolaan beban kerja harus realistis dan menjaga mutu.",
+    "difficulty": 2
+  },
+  {
+    "category": "TKP",
+    "topic": "Komunikasi",
+    "question": "Menyampaikan kebijakan tidak populer. Anda ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Menghindari pertanyaan"
+      },
+      {
+        "value": "B",
+        "label": "Jelaskan dasar, alasan, dampak, dan kanal pengaduan"
+      },
+      {
+        "value": "C",
+        "label": "Menyalahkan pimpinan"
+      },
+      {
+        "value": "D",
+        "label": "Memberi info berbeda"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Komunikasi publik perlu jelas, konsisten, dan transparan.",
+    "difficulty": 2
+  },
+  {
+    "category": "TKP",
+    "topic": "Inklusi",
+    "question": "Warga disabilitas datang untuk layanan. Anda ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Meminta pulang dengan pendamping"
+      },
+      {
+        "value": "B",
+        "label": "Menanyakan kebutuhan dan memberi akomodasi layak"
+      },
+      {
+        "value": "C",
+        "label": "Mengalihkan ke antrean akhir"
+      },
+      {
+        "value": "D",
+        "label": "Menganggap semua sama"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Layanan inklusif menyesuaikan kebutuhan individu.",
+    "difficulty": 2
+  },
+  {
+    "category": "TKP",
+    "topic": "Etika Digital",
+    "question": "Rekan mengunggah informasi internal kantor. Anda ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Menyebarkan"
+      },
+      {
+        "value": "B",
+        "label": "Mengingatkan pribadi tentang kerahasiaan dan aturan komunikasi"
+      },
+      {
+        "value": "C",
+        "label": "Menghina di publik"
+      },
+      {
+        "value": "D",
+        "label": "Menjadikan bahan candaan"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Penanganan proporsional melindungi informasi kedinasan.",
+    "difficulty": 2
+  },
+  {
+    "category": "TKP",
+    "topic": "Kepemimpinan",
+    "question": "Hasil tim belum mencapai target. Anda ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Menyalahkan anggota"
+      },
+      {
+        "value": "B",
+        "label": "Evaluasi bersama, tetapkan koreksi, pantau kemajuan"
+      },
+      {
+        "value": "C",
+        "label": "Mengubah target sepihak"
+      },
+      {
+        "value": "D",
+        "label": "Menutupi hasil"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Pemimpin mengevaluasi objektif dan menggerakkan perbaikan.",
+    "difficulty": 2
+  },
+  {
+    "category": "TKP",
+    "topic": "Pengembangan Diri",
+    "question": "Mendapat tugas yang belum pernah dikerjakan. Anda ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Menolak"
+      },
+      {
+        "value": "B",
+        "label": "Pelajari standar, minta arahan, evaluasi hasil"
+      },
+      {
+        "value": "C",
+        "label": "Serahkan semua ke rekan"
+      },
+      {
+        "value": "D",
+        "label": "Kerjakan tanpa memahami risiko"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Belajar aktif disertai konsultasi dan evaluasi meningkatkan kompetensi.",
+    "difficulty": 2
+  },
+  {
+    "category": "TKP",
+    "topic": "Keadilan",
+    "question": "Dua warga memenuhi syarat, salah satunya kenalan. Anda ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Dahulukan kenalan"
+      },
+      {
+        "value": "B",
+        "label": "Ikuti antrean dan kriteria berlaku"
+      },
+      {
+        "value": "C",
+        "label": "Beri jalur khusus"
+      },
+      {
+        "value": "D",
+        "label": "Minta warga lain mengalah"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Keputusan layanan harus berdasarkan aturan, bukan kedekatan.",
+    "difficulty": 2
+  },
+  {
+    "category": "TKP",
+    "topic": "Keputusan",
+    "question": "Data belum lengkap tetapi keputusan sementara dibutuhkan. Anda ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Menebak"
+      },
+      {
+        "value": "B",
+        "label": "Kumpulkan data minimum, nilai risiko, dokumentasikan"
+      },
+      {
+        "value": "C",
+        "label": "Menunda tanpa batas"
+      },
+      {
+        "value": "D",
+        "label": "Ikuti suara paling keras"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Keputusan bertanggung jawab memakai bukti dan mencatat pertimbangan.",
+    "difficulty": 2
+  },
+  {
+    "category": "TKP",
+    "topic": "Kolaborasi",
+    "question": "Unit lain meminta data untuk program bersama. Anda ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Menolak"
+      },
+      {
+        "value": "B",
+        "label": "Periksa kewenangan dan keamanan lalu bagikan seperlunya"
+      },
+      {
+        "value": "C",
+        "label": "Kirim seluruh basis data"
+      },
+      {
+        "value": "D",
+        "label": "Minta cari sendiri"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Kolaborasi harus sejalan dengan perlindungan data dan kewenangan.",
+    "difficulty": 2
+  },
+  {
+    "category": "TKP",
+    "topic": "Mutu",
+    "question": "Format laporan sering menimbulkan kesalahan. Anda ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Terus gunakan tanpa evaluasi"
+      },
+      {
+        "value": "B",
+        "label": "Kumpulkan bukti masalah dan usulkan validasi format"
+      },
+      {
+        "value": "C",
+        "label": "Hapus kolom sulit"
+      },
+      {
+        "value": "D",
+        "label": "Biarkan pemeriksa memperbaiki"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Perbaikan mutu berbasis bukti mencegah kesalahan berulang.",
+    "difficulty": 2
+  },
+  {
+    "category": "TKP",
+    "topic": "Netralitas",
+    "question": "Rekan meminta Anda mengarahkan warga memilih calon tertentu. Anda ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Gunakan posisi untuk mengarahkan"
+      },
+      {
+        "value": "B",
+        "label": "Tolak dan jaga netralitas pelayanan"
+      },
+      {
+        "value": "C",
+        "label": "Menyindir pilihan lain"
+      },
+      {
+        "value": "D",
+        "label": "Bagikan kampanye di kantor"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Aparatur wajib netral dan tidak memakai kewenangan untuk kepentingan politik.",
+    "difficulty": 2
+  },
+  {
+    "category": "TKP",
+    "topic": "Inisiatif",
+    "question": "Sistem antrean gangguan saat jam layanan. Anda ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Tutup layanan tanpa info"
+      },
+      {
+        "value": "B",
+        "label": "Ikuti prosedur gangguan, beri info, koordinasikan alternatif"
+      },
+      {
+        "value": "C",
+        "label": "Atur berdasar kenalan"
+      },
+      {
+        "value": "D",
+        "label": "Salahkan petugas IT"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Respons terbaik menggabungkan prosedur, komunikasi, dan koordinasi.",
+    "difficulty": 2
+  },
+  {
+    "category": "TKP",
+    "topic": "Akuntabilitas",
+    "question": "Diminta pertanggungjawaban anggaran. Anda ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Memberi perkiraan"
+      },
+      {
+        "value": "B",
+        "label": "Sajikan bukti dan catatan sebenarnya"
+      },
+      {
+        "value": "C",
+        "label": "Ubah tanggal bukti"
+      },
+      {
+        "value": "D",
+        "label": "Minta dokumen palsu"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Akuntabilitas membutuhkan bukti sah dan catatan akurat.",
+    "difficulty": 2
+  },
+  {
+    "category": "TKP",
+    "topic": "Empati",
+    "question": "Warga mengulang keluhan yang belum selesai. Anda ...",
+    "options": [
+      {
+        "value": "A",
+        "label": "Menyuruh berhenti"
+      },
+      {
+        "value": "B",
+        "label": "Dengarkan, cek status, jelaskan tindak lanjut realistis"
+      },
+      {
+        "value": "C",
+        "label": "Janji pasti hari ini"
+      },
+      {
+        "value": "D",
+        "label": "Mengabaikan"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Empati harus disertai tindak lanjut dan informasi jujur.",
+    "difficulty": 2
+  }
+]

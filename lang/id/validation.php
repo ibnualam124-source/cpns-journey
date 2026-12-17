@@ -1,0 +1,30 @@
+<?php
+
+return [
+    'required' => ':attribute wajib diisi.',
+    'email' => ':attribute harus berupa alamat email yang valid.',
+    'min' => ['string' => ':attribute minimal :min karakter.', 'numeric' => ':attribute minimal :min.', 'file' => ':attribute minimal :min KB.', 'array' => ':attribute minimal :min item.'],
+    'max' => ['string' => ':attribute maksimal :max karakter.', 'numeric' => ':attribute maksimal :max.', 'file' => ':attribute maksimal :max KB.', 'array' => ':attribute maksimal :max item.'],
+    'confirmed' => 'Konfirmasi :attribute tidak cocok.',
+    'unique' => ':attribute sudah digunakan.',
+    'date' => ':attribute bukan tanggal yang valid.',
+    'date_format' => 'Format :attribute harus :format.',
+    'after' => ':attribute harus setelah :date.',
+    'after_or_equal' => ':attribute harus pada atau setelah :date.',
+    'in' => ':attribute yang dipilih tidak valid.',
+    'exists' => ':attribute yang dipilih tidak valid.',
+    'string' => ':attribute harus berupa teks.',
+    'integer' => ':attribute harus berupa angka bulat.',
+    'numeric' => ':attribute harus berupa angka.',
+    'file' => ':attribute harus berupa berkas.',
+    'mimes' => ':attribute harus berformat: :values.',
+    'current_password' => 'Password saat ini salah.',
+    'password' => ['letters' => ':attribute harus mengandung huruf.', 'numbers' => ':attribute harus mengandung angka.'],
+    'attributes' => [
+        'title' => 'Nama aktivitas', 'category' => 'Kategori', 'task_date' => 'Tanggal',
+        'start_time' => 'Jam mulai', 'end_time' => 'Jam selesai', 'email' => 'Email',
+        'password' => 'Password', 'name' => 'Nama', 'question' => 'Soal', 'topic' => 'Topik',
+        'agency' => 'Instansi', 'position' => 'Jabatan', 'deadline' => 'Batas pendaftaran',
+        'exam_date' => 'Tanggal ujian', 'phone' => 'No. HP', 'file' => 'Berkas',
+    ],
+];
